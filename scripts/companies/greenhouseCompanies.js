@@ -1,4 +1,5 @@
 export const greenhouseCompanies = [
+  'ernesta',
   'mozilla',
   'shopmy',
   'resortpass',

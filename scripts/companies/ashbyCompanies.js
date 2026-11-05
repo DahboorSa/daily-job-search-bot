@@ -1,4 +1,6 @@
 export const ashbyCompanies = [
+  'flaglerhealth',
+  'boon',
   'clickhouse',
   'traba',
   'jump',

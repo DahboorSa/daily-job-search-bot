@@ -1,4 +1,5 @@
 export const leverCompanies = [
+  'tryjeeves',
   'logrocket',
   'CollectlyInc',
   'luxurypresence',
