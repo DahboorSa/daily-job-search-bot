@@ -1,4 +1,6 @@
 export const greenhouseCompanies = [
+  'truebill',
+  'tavily',
   'ernesta',
   'mozilla',
   'shopmy',

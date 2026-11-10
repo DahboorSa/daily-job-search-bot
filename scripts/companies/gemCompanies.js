@@ -1,4 +1,5 @@
 export const gemCompanies = [
+  'fetch',
   'bigpanda',
   'bikky',
   'gem',

@@ -1,4 +1,9 @@
 export const ashbyCompanies = [
+  'rho',
+  'hebbia-ai',
+  'ether.fi',
+  'vise',
+  'SkyLink',
   'flaglerhealth',
   'boon',
   'clickhouse',
