@@ -1,4 +1,6 @@
 export const ashbyCompanies = [
+  'forgepoint',
+  'sentilink',
   'rho',
   'hebbia-ai',
   'ether.fi',
