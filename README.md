@@ -578,4 +578,4 @@ Made with 🌸 by **Sebaa Dahboor**
 
 ## 📄 License
 
-MIT — free to use, modify, and share.
+MIT — free to use, modify, and share. See [LICENSE](LICENSE) for details.
